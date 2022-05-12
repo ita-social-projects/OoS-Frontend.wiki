@@ -8,8 +8,8 @@ _Validation Hint component accepts **form-control** for validation and displays 
 4) Now all validations should be added to validators, in this way we can be sure of **the same input and form control flow/values**
 
 ## **HOW TO USE**
-1. **REQUIRED **- pass only formControl if the input is required
-2. **LENGTH **- pass formControl, min and max length that the input must have. Use ValidationConstants.
+1. **REQUIRED ** - pass only formControl if the input is required
+2. **LENGTH ** - pass formControl, min and max length that the input must have. Use ValidationConstants.
 ![image](https://user-images.githubusercontent.com/27493959/168074048-8e519b90-14bb-4cfb-b3dd-2aaf431d7d82.png)
 3. **FORBIDDEN CHARACTERS** - pass formControl, and characters that are should be displayed as a validation-hint text. use them from constant ValidationTextField. use naming that is easy to understand but not too specific.
 4. **DATE FORMAT** - pass formControl and minMaxDate flag (boolean) that will check date format and date range.
