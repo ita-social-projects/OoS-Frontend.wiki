@@ -20,6 +20,7 @@ _Validation Hint component accepts **form-control** for validation and displays 
 
 _Example od USE:_
 ![image](https://user-images.githubusercontent.com/27493959/168000263-e446d89d-febd-4bcd-99a2-9def8b4c80cb.png)
+![image](https://user-images.githubusercontent.com/27493959/168075290-b237b33b-9a76-4557-9258-23c32c6e6f48.png)
 
 _The OLD ONE:_
 ![image](https://user-images.githubusercontent.com/27493959/168000449-39090eb2-7df1-41e5-a244-385c858555d3.png)
