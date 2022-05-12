@@ -1,4 +1,4 @@
-# Validation Hint component accepts **form-control** for validation and displays **ALL the errors**
+## # Validation Hint component accepts **form-control** for validation and displays **ALL the errors**
 
 ## Only **one component** can now be used for **all** **validations**.
 
