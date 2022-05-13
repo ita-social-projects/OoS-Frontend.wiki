@@ -88,8 +88,8 @@
 1. **Прізвище**  - required, minLength=1, maxLength=30, не можна цифри
 2. **Ім*я**  - required, minLength=1, maxLength=30, не можна цифри
 3. **По Батькові** - required, minLength=1, maxLength=30, не можна цифри
-4. **Телефон**- required, тільки цифри
-![image](https://user-images.githubusercontent.com/27493959/168293981-3c88f460-dac6-4317-81e6-00f5aa2eedbf.png)
+4. **Телефон** - required, тільки цифри
+![image](https://user-images.githubusercontent.com/27493959/168295391-5eca6a4c-3988-4887-b907-94aa36cf65b3.png)
 
 
 
