@@ -57,14 +57,14 @@
 4. **Вебсайт**- maxLength=256, усі символи
 5. **Фейсбук**- maxLength=256, усі символи
 6. **Інстаграм**- maxLength=256, усі символи
-7. **Вік **- required, тільки цифри
+7. **Вік**- required, тільки цифри
 8. **Дні Години** - required (формат автоматично буде правильний)
-9. **Ціна **- required, тільки цифри
-10. **Опис **- - required, minLength=3, maxLength=500
+9. **Ціна**- required, тільки цифри
+10. **Опис**- - required, minLength=3, maxLength=500
 11. **Директор**  - required, minLength=1, maxLength=60, не можна цифри
-12. ООП - нема валідації (_**!додати макс довжину?**_)
-13. Категорії - required, автоматично правильнйи формат
-14. ключові слвоа - required, усі символи, макс кількість 5
+12. **ООП** - нема валідації (_**!додати макс довжину?**_)
+13. **Категорії **- required, автоматично правильнйи формат
+14. **Ключові слова**- required, усі символи, макс кількість 5
 15. **Місто**- required, minLength=1, maxLength=15, усі символи 
 16. **Вулиця**- required, minLength=1, maxLength=30, усі символи 
 17. **Будинок**- required, minLength=1, maxLength=15, усі символи 
@@ -72,8 +72,8 @@
 18. **Прізвище**  - required, minLength=1, maxLength=30, не можна цифри
 19. **Ім*я**  - required, minLength=1, maxLength=30, не можна цифри
 20. **По Батькові** - required, minLength=1, maxLength=30, не можна цифри
-21. **Дата народження **  - required, ДД/ММ/РРРР
-22. **Опис **- - required, minLength=3, maxLength=300
+21. **Дата народження**  - required, ДД/ММ/РРРР
+22. **Опис**- - required, minLength=3, maxLength=300
 Форма:
 ![image](https://user-images.githubusercontent.com/27493959/168291504-58424319-af2d-44fe-a95e-31bbc138e036.png)
 
