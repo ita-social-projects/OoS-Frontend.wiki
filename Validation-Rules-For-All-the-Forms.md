@@ -21,7 +21,7 @@
 4. **Скорочена назва** - required, minLength=1, maxLength=60, усі символи
 5. **Піб Керівника**  - required, minLength=1, maxLength=60, не можна цифри
 6. **Дата народження керівника**  - required, ДД/ММ/РРРР
-_7. **ЄДПРОУ чи ІПН** - required, minLength=8, maxLength=10, усі символи   **! уточнити**_
+7. _**ЄДПРОУ чи ІПН** - required, minLength=8, maxLength=10, усі символи   **! уточнити**_
 8. **Емейл**- required, формат емейлу
 9. **Телефон**- required, тільки цифри
 10. **Вебсайт**- maxLength=256, усі символи
@@ -46,7 +46,7 @@ _7. **ЄДПРОУ чи ІПН** - required, minLength=8, maxLength=10, усі �
 6. **Соціальна група** - нема валідації, по дефолту ставиться відсутня
 7. **Місце проживання** - maxLength=256, усі символи 
 8. **Місце навчання** - maxLength=256, усі символи 
-_9. **Свідотство** -minLength=10, maxLength=20, усі символи _
+9. _**Свідотство** -minLength=10, maxLength=20, усі символи_
 
 ![image](https://user-images.githubusercontent.com/27493959/168294495-4aaa9ffb-030b-4bd1-b024-732ebcb944b9.png)
 
