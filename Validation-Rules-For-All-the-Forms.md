@@ -41,7 +41,7 @@
 1. **Прізвище**  - required, minLength=1, maxLength=30, не можна цифри
 2. **Ім*я**  - required, minLength=1, maxLength=30, не можна цифри
 3. **По Батькові** - required, minLength=1, maxLength=30, не можна цифри
-4. **Дата народження **  - required, ДД/ММ/РРРР
+4. **Дата народження**  - required, ДД/ММ/РРРР
 5. **Стать**- required
 6. **Соціальна група** - нема валідації, по дефолту ставиться відсутня
 7. **Місце проживання** - maxLength=256, усі символи 
@@ -63,7 +63,7 @@
 10. **Опис**- - required, minLength=3, maxLength=500
 11. **Директор**  - required, minLength=1, maxLength=60, не можна цифри
 12. **ООП** - нема валідації (_**!додати макс довжину?**_)
-13. **Категорії **- required, автоматично правильнйи формат
+13. **Категорії**- required, автоматично правильнйи формат
 14. **Ключові слова**- required, усі символи, макс кількість 5
 15. **Місто**- required, minLength=1, maxLength=15, усі символи 
 16. **Вулиця**- required, minLength=1, maxLength=30, усі символи 
@@ -73,8 +73,7 @@
 19. **Ім*я**  - required, minLength=1, maxLength=30, не можна цифри
 20. **По Батькові** - required, minLength=1, maxLength=30, не можна цифри
 21. **Дата народження**  - required, ДД/ММ/РРРР
-22. **Опис**- - required, minLength=3, maxLength=300
-Форма:
+22. **Опис** - required, minLength=3, maxLength=300
 ![image](https://user-images.githubusercontent.com/27493959/168291504-58424319-af2d-44fe-a95e-31bbc138e036.png)
 
 ## Додати адміністратора гуртка/заступника директора
@@ -83,7 +82,6 @@
 3. **По Батькові** - required, minLength=1, maxLength=30, не можна цифри
 4. **Телефон**- required, тільки цифри
 5. **Емейл**- required, формат емейлу
-Форма:
 ![image](https://user-images.githubusercontent.com/27493959/168293530-cac644a3-0390-43c0-aadf-ad4d5154fc33.png)
 
 ## Редагування власної інформації
@@ -91,7 +89,6 @@
 2. **Ім*я**  - required, minLength=1, maxLength=30, не можна цифри
 3. **По Батькові** - required, minLength=1, maxLength=30, не можна цифри
 4. **Телефон**- required, тільки цифри
-Форма:
 ![image](https://user-images.githubusercontent.com/27493959/168293981-3c88f460-dac6-4317-81e6-00f5aa2eedbf.png)
 
 
