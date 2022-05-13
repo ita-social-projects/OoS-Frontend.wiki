@@ -35,7 +35,6 @@
 18. **Будинок**- required, minLength=1, maxLength=15, усі символи (Аналогічно 23)
 24. **Статус** - нема валідації, по дефолту ставиться працює
 25. **Опис** - required, minLength=3, maxLength=2000
-Форма:
 ![image](https://user-images.githubusercontent.com/27493959/168294306-81d72c5d-a4a5-4fdc-bb01-7f62c109b614.png)
 
 ## Додати дитину
@@ -47,8 +46,8 @@
 6. **Соціальна група** - нема валідації, по дефолту ставиться відсутня
 7. **Місце проживання** - maxLength=256, усі символи 
 8. **Місце навчання** - maxLength=256, усі символи 
-9. **Свідотство**- minLength=10, maxLength=20, усі символи
-Форма:
+9. **Свідотство** -minLength=10, maxLength=20, усі символи 
+
 ![image](https://user-images.githubusercontent.com/27493959/168294495-4aaa9ffb-030b-4bd1-b024-732ebcb944b9.png)
 
 ## Створити гурток
