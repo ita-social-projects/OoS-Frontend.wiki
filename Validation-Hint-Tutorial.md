@@ -11,7 +11,6 @@ _Validation Hint component accepts **form-control** for validation and displays 
 2. **LENGTH ** - pass formControl, min and max length that the input must have. Use ValidationConstants.
 ![image](https://user-images.githubusercontent.com/27493959/168074048-8e519b90-14bb-4cfb-b3dd-2aaf431d7d82.png)
 3. **DATE FORMAT** - pass formControl and minMaxDate flag (boolean) that will check date format and date range.
-![image](https://user-images.githubusercontent.com/27493959/168073698-a655e6fc-a874-4dc3-8ac9-a08513f2065b.png)
 4. Check that the FormGroup/FormControls from the ts file have **EXACT same validations** (use the same values, constants, regex). The validation hint will be displayed only if the formcontrol is _**Invalid**_.
 
 ***
