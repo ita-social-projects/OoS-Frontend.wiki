@@ -39,9 +39,9 @@
 ![image](https://user-images.githubusercontent.com/27493959/168294306-81d72c5d-a4a5-4fdc-bb01-7f62c109b614.png)
 
 ## Додати дитину
-1. **Прізвище**  - required, minLength=1, maxLength=30, (кирилиця та символи ( ' - ) )
-2. **Ім*я**  - required, minLength=1, maxLength=30, (кирилиця та символи ( ' - ) )
-3. **По Батькові** - required, minLength=1, maxLength=30, (кирилиця та символи ( ' - ) )
+1. **Прізвище**  - required, minLength=1, maxLength=60 (кирилиця та символи ( ' - ) )
+2. **Ім*я**  - required, minLength=1, maxLength=60 (кирилиця та символи ( ' - ) )
+3. **По Батькові** - required, minLength=1, maxLength=60 (кирилиця та символи ( ' - ) )
 4. **Дата народження**  - required, ДД/ММ/РРРР
 5. **Стать**- required
 6. **Соціальна група** - нема валідації, по дефолту ставиться відсутня
@@ -61,34 +61,34 @@
 7. **Вік**- required, тільки цифри
 8. **Дні Години** - required (формат автоматично буде правильний)
 9. **Ціна**- required, тільки цифри
-10. **Опис**- - required, minLength=1, maxLength=500
+10. **Опис**- - required, minLength=3, maxLength=500
 11. **Директор**  - required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
-12. **ООП** - нема валідації (_**!додати макс довжину?**_)
+12. **ООП** - maxLength=256
 13. **Категорії**- required, автоматично правильнйи формат
 14. **Ключові слова**- required, макс кількість 5
 15. **Місто**- required,  minLength=1, maxLength=60, кирилиця кирилиця 
 16. **Вулиця**- required,  minLength=1, maxLength=60, кирилиця кирилиця 
 17. **Будинок**- required,  minLength=1, maxLength=60, кирилиця, кирилиця 
 Вчителі:
-18. **Прізвище**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
-19. **Ім*я**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
-20. **По Батькові** - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
+18. **Прізвище**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
+19. **Ім*я**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
+20. **По Батькові** - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
 21. **Дата народження**  - required, ДД/ММ/РРРР
 22. **Опис** - required, minLength=3, maxLength=300
 ![image](https://user-images.githubusercontent.com/27493959/168291504-58424319-af2d-44fe-a95e-31bbc138e036.png)
 
 ## Додати адміністратора гуртка/заступника директора
-1. **Прізвище**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
-2. **Ім*я**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
-3. **По Батькові** - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
+1. **Прізвище**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
+2. **Ім*я**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
+3. **По Батькові** - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
 4. **Телефон**- required, тільки цифри
 5. **Емейл**- required, формат емейлу
 ![image](https://user-images.githubusercontent.com/27493959/168293530-cac644a3-0390-43c0-aadf-ad4d5154fc33.png)
 
 ## Редагування власної інформації
-1. **Прізвище**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
-2. **Ім*я**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
-3. **По Батькові** - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
+1. **Прізвище**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
+2. **Ім*я**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
+3. **По Батькові** - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
 4. **Телефон** - required, тільки цифри
 ![image](https://user-images.githubusercontent.com/27493959/168295391-5eca6a4c-3988-4887-b907-94aa36cf65b3.png)
 
