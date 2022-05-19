@@ -29,11 +29,11 @@
 11. **Фейсбук**- maxLength=256
 12. **Інстаграм**- maxLength=256
 13. **Засновник**- required, minLength=1, maxLength=60,(кирилиця та символи ( ' - ) )
-14. **Область**- required, minLength=1, maxLength=15, кирилиця (Аналогічно 19)
-15. **Місто**- required, minLength=1, maxLength=15, кирилиця (Аналогічно 20)
-16. **Райони** - required, minLength=1, maxLength=15, кирилиця (Аналогічно 21)
-17. **Вулиця**- required, minLength=1, maxLength=30, кирилиця (Аналогічно 22)
-18. **Будинок**- required, minLength=1, maxLength=15, кирилиця(Аналогічно 23)
+14. **Область**- required, minLength=1, maxLength=60, кирилиця (Аналогічно 19)
+15. **Місто**- required,  minLength=1, maxLength=60, кирилиця (Аналогічно 20)
+16. **Райони** - required,  minLength=1, maxLength=60, кирилиця (Аналогічно 21)
+17. **Вулиця**- required,  minLength=1, maxLength=60, кирилиця (Аналогічно 22)
+18. **Будинок**- required,  minLength=1, maxLength=60, кирилиця(Аналогічно 23)
 24. **Статус** - нема валідації, по дефолту ставиться працює
 25. **Опис** - required, minLength=3, maxLength=2000
 ![image](https://user-images.githubusercontent.com/27493959/168294306-81d72c5d-a4a5-4fdc-bb01-7f62c109b614.png)
@@ -66,9 +66,9 @@
 12. **ООП** - нема валідації (_**!додати макс довжину?**_)
 13. **Категорії**- required, автоматично правильнйи формат
 14. **Ключові слова**- required, макс кількість 5
-15. **Місто**- required, minLength=1, maxLength=15, кирилиця 
-16. **Вулиця**- required, minLength=1, maxLength=30, кирилиця 
-17. **Будинок**- required, minLength=1, maxLength=15, кирилиця 
+15. **Місто**- required,  minLength=1, maxLength=60, кирилиця кирилиця 
+16. **Вулиця**- required,  minLength=1, maxLength=60, кирилиця кирилиця 
+17. **Будинок**- required,  minLength=1, maxLength=60, кирилиця, кирилиця 
 Вчителі:
 18. **Прізвище**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
 19. **Ім*я**  - required, minLength=1, maxLength=30,  (кирилиця та символи ( ' - ) )
