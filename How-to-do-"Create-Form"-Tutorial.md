@@ -11,8 +11,8 @@ For example user-config:
 **1) Styles** -
 Import appropriate styles.
 For form-wrapper only create-form-wrapperstyle, for sub-form - create-form style. Sometimes for the form you need both, for the second type (full form) you ALWAYS need both - for general form view creation and for styling inputs inside;
-@import "src/app/shared/styles/create-form-wrapper.scss";
-@import "src/app/shared/styles/create-form.scss";
+* @import "src/app/shared/styles/create-form-wrapper.scss";
+* @import "src/app/shared/styles/create-form.scss";
 
 **2) Abstract Create Form Component** -
 create-form-wrapper should EXTENDS abstract create-form-component. This simple component has general important functionality and characteristics for the instance creation.
