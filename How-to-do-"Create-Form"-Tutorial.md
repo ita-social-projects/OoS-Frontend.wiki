@@ -27,7 +27,7 @@ Forms should have guard [CanLoad] and [CanDeactivate]. CanLoad is needed to not 
 **4) Validations** -
 All the forms MUST have validators and validator-hint-component below the input with corresponding attributes for correct validation flow.
 
-**5) Next/Submit Buttons**
+**5) Next/Submit Buttons** -
 Next Step/Submit button should be disabled if the Form or Array of Forms is invalid;
 
 **6) Navigation Path** -
