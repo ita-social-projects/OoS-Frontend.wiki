@@ -1,4 +1,4 @@
-There are two types of create forms in **Oos application**:
+There are two types of create forms in the **Oos application**:
 1) **create-forms-wrappers - this type looks like wrapper that consists of several subForms.**
 For example create-child and inside this component there are several child-forms:
 ![image](https://user-images.githubusercontent.com/27493959/169455152-66607a49-b579-4fe0-881c-8a940bcb300f.png)
