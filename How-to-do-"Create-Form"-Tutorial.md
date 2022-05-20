@@ -34,4 +34,4 @@ Next Step/Submit button should be disabled if the Form or Array of Forms is inva
 To each form should be added navigation path. Mark TODO if there is none. Create-abstract-form forces you to add this method to the component.
 
 **7) Stepper** -
-If the is a stepper, then set [linear]="!editMode" attribute to it. 
+If there is a stepper, then set [linear]="!editMode" attribute to it. 
