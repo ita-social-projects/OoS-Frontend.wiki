@@ -2,7 +2,7 @@ There are two types of create forms:
 1) **create-forms-wrappers - this type looks like wrapper that consists of several subForms.**
 For example create-child and inside this component there are several child-forms:
 ![image](https://user-images.githubusercontent.com/27493959/169455152-66607a49-b579-4fe0-881c-8a940bcb300f.png)
-2) **full-create forms - this type consists of the form-wrapper and has one small form inside**
+2) **full-create forms - this type consists of the form-wrapper and has one small form inside.**
 For example user-config:
 ![image](https://user-images.githubusercontent.com/27493959/169455428-4d754a03-f874-4e8a-bb29-70f8a4047e7f.png)
 
