@@ -9,3 +9,6 @@ https://github.com/ita-social-projects/OoS-Frontend/wiki/Validation-Hint-Tutoria
 ###  Validation Rules For All The Forms
 
 https://github.com/ita-social-projects/OoS-Frontend/wiki/Validation-Rules-For-All-the-Forms
+
+###  How To Do Create-Form Tutorial
+https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-do-%22Create-Form%22-Tutorial
