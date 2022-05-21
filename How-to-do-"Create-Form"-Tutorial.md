@@ -35,3 +35,5 @@ To each form should be added navigation path. Mark TODO if there is none. Create
 
 **7) Stepper** -
 If there is a stepper, then set [linear]="!editMode" attribute to it. 
+
+**8) Value triming** - add appTrimValue directive to text-input and text areas, so it will remove spaces in string
