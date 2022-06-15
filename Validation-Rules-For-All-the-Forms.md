@@ -35,7 +35,8 @@
 17. **Вулиця**- required,  minLength=1, maxLength=60, кирилиця (Аналогічно 22)
 18. **Будинок**- required,  minLength=1, maxLength=60, кирилиця(Аналогічно 23)
 24. **Статус** - нема валідації, по дефолту ставиться працює
-25. **Опис** - required, minLength=3, maxLength=2000
+25. **Тип Закладу** - required
+26. **Опис** - required, minLength=3, maxLength=2000
 ![image](https://user-images.githubusercontent.com/27493959/168294306-81d72c5d-a4a5-4fdc-bb01-7f62c109b614.png)
 
 ## Додати дитину
