@@ -63,7 +63,7 @@
 8. **Дні Години** - required (формат автоматично буде правильний)
 9. **Ціна**- required, тільки цифри
 10. **Опис**- - required, minLength=3, maxLength=500
-11. **Директор**  - required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
+11. **Директор (the director was removed)**  - required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 12. **ООП** - maxLength=256
 13. **Категорії**- required, автоматично правильнйи формат
 14. **Ключові слова**- required, макс кількість 5
