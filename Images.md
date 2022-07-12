@@ -9,7 +9,7 @@
 **preview size:** 512x512; 
 **full size:** 1280x720;
 ### Вчитель:
-**Image format: **jpeg, png;
+**Image format:** jpeg,png;
 **pcs:** 1; 
 **preview size:** 512x512; 
 **full size:** 512x512;
