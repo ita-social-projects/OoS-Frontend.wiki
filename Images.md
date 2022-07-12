@@ -12,4 +12,4 @@
 **Image format: **jpeg, png;
 **pcs:** 1; 
 **preview size:** 512x512; 
-**full size: ** 512x512;
+**full size:** 512x512;
