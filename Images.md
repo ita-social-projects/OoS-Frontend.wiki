@@ -13,3 +13,6 @@
 **pcs:** 1; 
 **preview size:** 512x512; 
 **full size:** 512x512;
+
+**Input size:** 15 Mb
+**Output size:** 1 Mb
