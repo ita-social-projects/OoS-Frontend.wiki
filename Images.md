@@ -3,11 +3,17 @@
 **pcs:** 4; 
 **preview size:** 512x512; 
 **full size: ** 1280x720;
+**Input size:** 15 Mb
+**Output size:** 1 Mb
+
 ### Гурток:
 **Image format:** jpeg,png;
 **pcs:** 10, 
 **preview size:** 512x512; 
 **full size:** 1280x720;
+**Input size:** 15 Mb
+**Output size:** 1 Mb
+
 ### Вчитель:
 **Image format:** jpeg,png;
 **pcs:** 1; 
