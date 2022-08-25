@@ -81,7 +81,7 @@ Error message:
 
 "Потрібна електронна адреса"
 
-**Пароль** - required
+**Пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ],(!@#$%&*)
 
 **Error while creating:** on clicking button "Зареєструватися"
 
