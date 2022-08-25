@@ -25,7 +25,7 @@ Text:
 
 **Error while creating:** on clicking button "Зареєструватися"
 
-[Service message displayed in header of the screen]
+[Service message displayed in the header of the screen]
 
 Помилка! Пароль має складатися мінімум з 8-ми символів, із них одна головна літера, цифри та спецсимволи (!@#$%&*)
 
@@ -42,8 +42,7 @@ Text:
 Необхідно ввести пароль
 
 
-![9999](https://user-images.githubusercontent.com/12609814/133083572-2d04fd0c-5d3d-4ad1-8954-04f8fd3a78ba.png)
-
+![Registration](https://user-images.githubusercontent.com/12609814/186648034-3ffe4f3e-e836-47d1-918e-a6b625121568.png)
 
 **Прізвище**- required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 
@@ -61,8 +60,7 @@ Text:
 
 **Повторити пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ],(!@#$%&*)
 
-
-![Registration](https://user-images.githubusercontent.com/12609814/186648034-3ffe4f3e-e836-47d1-918e-a6b625121568.png)
+![9999](https://user-images.githubusercontent.com/12609814/133083572-2d04fd0c-5d3d-4ad1-8954-04f8fd3a78ba.png)
 
 ![Registration2](https://user-images.githubusercontent.com/12609814/186648045-6a7b7ec8-1bf1-4028-a08d-87bad2f82902.png)
 
@@ -71,7 +69,10 @@ Text:
 
 ![Registration4](https://user-images.githubusercontent.com/12609814/186648056-77d991b7-7e94-41ab-a05a-d87474274dc1.png)
 
+Error while resetting password: on clicking button "Відновити пароль"
+
+[Service message displayed under the field highlighted red color]
+
+Вказаний емейл не знайдено. Перевірте будь ласка правильність введення
+
 ![Registration5](https://user-images.githubusercontent.com/12609814/186648066-be248ce7-e329-4979-a92f-fa3f846b5e8b.png)
-
-
-
