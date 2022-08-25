@@ -60,7 +60,9 @@ Text:
 
 **Повторити пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ],(!@#$%&*)
 
-![9999](https://user-images.githubusercontent.com/12609814/133083572-2d04fd0c-5d3d-4ad1-8954-04f8fd3a78ba.png)
+<img width="412" alt="__________________________2022-08-25____16 19 50" src="https://user-images.githubusercontent.com/12609814/186676029-d6d0e07a-3fca-423a-9f8a-50e678a71f8c.png">
+
+
 
 ![Registration2](https://user-images.githubusercontent.com/12609814/186648045-6a7b7ec8-1bf1-4028-a08d-87bad2f82902.png)
 
