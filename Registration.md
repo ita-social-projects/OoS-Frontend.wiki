@@ -75,12 +75,6 @@ Text:
 
 "Перевірте дані email має складатися мінімум з 6-ти символів латиниці A-Z a-z та цифр 0-9 наприклад "email@companyname.com"
 
-Empty login field:
-
-Error message:
-
-"Потрібна електронна адреса"
-
 **Пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ],(!@#$%&*)
 
 **Error while creating:** on clicking button "Зареєструватися"
