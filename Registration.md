@@ -30,7 +30,7 @@ Text:
 
 ![9999](https://user-images.githubusercontent.com/12609814/133083572-2d04fd0c-5d3d-4ad1-8954-04f8fd3a78ba.png)
 
-**Прізвище **- required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
+**Прізвище**- required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 **Ім*я** - required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 **По Батькові** - non-required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 **Телефон** - required, тільки цифри
