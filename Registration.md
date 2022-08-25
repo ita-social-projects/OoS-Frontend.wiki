@@ -85,7 +85,7 @@ Error message:
 
 **Error while creating:** on clicking button "Зареєструватися"
 
-[Service message displayed in the header of the screen]
+[Service message displayed under the field highlighted red color]
 
 Помилка! Пароль має складатися мінімум з 8-ми символів, із них одна головна літера, цифри та спецсимволи (!@#$%&*)
 
