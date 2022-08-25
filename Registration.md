@@ -6,34 +6,19 @@ Default: empty with grey text "email@companyname.com"
 
 Required: yes
 
-Unique: yes
-
-Length : 6 (with all symbols ". - _" and "@") - 256
-
-Validation mask : [login]@[domain].[ext]
-
-Allowed characters: [A-Z a-z 0-9 ]
-
-Invalid characters: Cyrillic characters, and these not specified in Allowed characters and space
-
-Error message:
-
-Text:
-
-"Перевірте дані email має складатися мінімум з 6-ти символів латиниці A-Z a-z та цифр 0-9 наприклад "email@companyname.com"
-
 Empty login field:
+
 Error message:
+
 "Потрібна електронна адреса"
 
+User not found:
+
+Error message:
+
+"За введеними даними користувача не знайдено. Перевірте будь ласка правильність введених даних"
+
 **Пароль** 
-
-
-**Error while creating:** on clicking button "Зареєструватися"
-
-[Service message displayed in the header of the screen]
-
-Помилка! Пароль має складатися мінімум з 8-ми символів, із них одна головна літера, цифри та спецсимволи (!@#$%&*)
 
 **Error while login:** on clicking the button "Увійти"
 
@@ -47,6 +32,11 @@ Error message:
 
 Необхідно ввести пароль
 
+User not found:
+
+Error message:
+
+"За введеними даними користувача не знайдено. Перевірте будь ласка правильність введених даних"
 
 
 ***
