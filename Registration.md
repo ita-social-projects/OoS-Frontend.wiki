@@ -56,7 +56,7 @@ Text:
 
 **Емейл** - required 
 
-**Пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ], (!@#$%&*)
+**Пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ], (!@#$%&*) Hint: Text:"Пароль має містити мінімум 8 сиволів та спецсимволи", text color:grey
 
 **Повторити пароль** - required, minLength=8, maxLength=60,[A-Z a-z 0-9 ],(!@#$%&*)
 
