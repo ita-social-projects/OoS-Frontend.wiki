@@ -34,6 +34,7 @@ Text:
 **Ім*я** - required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 **По Батькові** - non-required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 **Телефон** - required, тільки цифри
+**Стать** - required (by default: чоловіча)
 
 
 ![Registration](https://user-images.githubusercontent.com/12609814/186648034-3ffe4f3e-e836-47d1-918e-a6b625121568.png)
