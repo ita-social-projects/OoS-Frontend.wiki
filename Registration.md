@@ -87,6 +87,9 @@ Text:
 
 <img width="412" alt="__________________________2022-08-25____16 19 50" src="https://user-images.githubusercontent.com/12609814/186676029-d6d0e07a-3fca-423a-9f8a-50e678a71f8c.png">
 
+**Error while creating:** if passwords do not match
+
+ "Паролі не збігаються"
 
 ***
 
