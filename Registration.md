@@ -91,6 +91,10 @@ Text:
 
  "Паролі не збігаються"
 
+**Error while creating:** if the account with entered email already exists 
+
+"Користувача з таким емейл вже зареєстровано"
+
 ***
 
 
