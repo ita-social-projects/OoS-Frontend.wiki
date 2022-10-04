@@ -6,25 +6,17 @@ Default: empty with grey text "email@companyname.com"
 
 Required: yes
 
-***
-
-
-
-
-
 Empty login field:
 
 Error message:
 
 "Потрібна електронна адреса"
 
-
 User not found:
 
 Error message:
 
 "За введеними даними користувача не знайдено. Перевірте будь ласка правильність введених даних"
-
 
 **Пароль** 
 
@@ -34,13 +26,11 @@ Error message:
 
 Невірно введено пароль
 
-
 **If empty while login** on clicking the button "Увійти"
 
 [Service message displayed under the field highlighted red color]
 
 Необхідно ввести пароль
-
 
 User not found:
 
