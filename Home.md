@@ -12,3 +12,6 @@ https://github.com/ita-social-projects/OoS-Frontend/wiki/Validation-Rules-For-Al
 
 ###  How To Do Create-Form Tutorial
 https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-do-%22Create-Form%22-Tutorial
+
+### How To Create A Stretchable Table
+https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-create-a-stretchable-table
