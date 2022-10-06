@@ -69,7 +69,7 @@
 14. **Ключові слова**- required, макс кількість 5
 15. **Місто**- required,  minLength=1, maxLength=60, кирилиця кирилиця 
 16. **Вулиця**- required,  minLength=1, maxLength=60, кирилиця кирилиця 
-17. **Будинок**- required,  minLength=1, maxLength=60, кирилиця, кирилиця 
+17. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, кирилиця 
 Вчителі:
 18. **Прізвище**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
 19. **Ім*я**  - required, minLength=1, maxLength=60,  (кирилиця та символи ( ' - ) )
