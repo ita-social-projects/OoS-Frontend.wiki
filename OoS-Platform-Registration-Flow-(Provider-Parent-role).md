@@ -4,4 +4,4 @@ The **parent role** is a very simple role, so User data = Parent Data, no additi
 
 On the contrary, the **provider role** is much more complicated, it requires both email confirmation and additional data, so after successful user creation, the user should submit another form, and only after that can be logged in to the platform with access to personal cabinet
 
-![image](https://user-images.githubusercontent.com/27493959/208379252-e393e8ca-d0d4-448e-bd69-67caabd7fc34.png)
+![image](https://user-images.githubusercontent.com/27493959/208382874-ee74e5b5-4f8d-4b28-a7bb-747794e9eda3.png)
