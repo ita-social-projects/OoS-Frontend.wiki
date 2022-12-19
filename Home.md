@@ -15,3 +15,6 @@ https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-do-%22Create-For
 
 ### How To Create A Stretchable Table
 https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-create-a-stretchable-table
+
+### User Registration Flow (FLOWCHART)
+https://github.com/ita-social-projects/OoS-Frontend/wiki/OoS-Platform-Registration-Flow-(Provider-Parent-role)
