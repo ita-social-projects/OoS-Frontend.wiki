@@ -16,7 +16,7 @@ https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-do-%22Create-For
 ### How To Create A Stretchable Table
 https://github.com/ita-social-projects/OoS-Frontend/wiki/How-to-create-a-stretchable-table
 
-### Role Hierarchy
+### Role Hierarchy (ORG CHART)
 https://github.com/ita-social-projects/OoS-Frontend/wiki/Role-Hierarchy
 
 ### User Registration Flow (FLOWCHART)
