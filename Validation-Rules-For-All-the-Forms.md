@@ -37,6 +37,7 @@
 24. **Статус** - нема валідації, по дефолту ставиться працює
 25. **Тип Закладу** - required
 26. **Опис** - required, minLength=3, maxLength=2000
+27. **Назва розділу** - required, minLength=3, maxLength=100
 ![image](https://user-images.githubusercontent.com/27493959/168294306-81d72c5d-a4a5-4fdc-bb01-7f62c109b614.png)
 
 ## Додати дитину
