@@ -22,7 +22,7 @@
 4. **Скорочена назва** - required, minLength=1, maxLength=60
 5. **Піб Керівника**  - required, minLength=1, maxLength=60, (кирилиця та символи ( ' - ) )
 6. **Дата народження керівника**  - required, ДД/ММ/РРРР
-7. _**ЄДПРОУ чи ІПН** - required, minLength=8, maxLength=10
+7. _**ЄДРПОУ чи ІПН** - required, minLength=8, maxLength=10
 8. **Емейл**- required, формат емейлу
 9. **Телефон**- required, тільки цифри
 10. **Вебсайт**- maxLength=256
