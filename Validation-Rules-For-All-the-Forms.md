@@ -94,7 +94,7 @@
 4. **Телефон** - required, тільки цифри
 ![image](https://user-images.githubusercontent.com/27493959/168295391-5eca6a4c-3988-4887-b907-94aa36cf65b3.png)
 
-# Створення посади
+## Створення посади
 ![New Position](https://github.com/user-attachments/assets/199d5b21-1c9a-4e9f-8309-b0ca4372a6eb)
 
 1. **Повна назва** – required, minLength=3, maxLength=120
