@@ -24,7 +24,7 @@
 6. **Дата народження керівника**  - required, ДД/ММ/РРРР
 7. _**ЄДРПОУ чи ІПН** - required, minLength=8, maxLength=10
 8. **Емейл**- required, формат емейлу
-9. **Телефон**- required, тільки цифри
+9. **Телефон**- required, тільки цифри, [міжнародний формат](https://en.wikipedia.org/wiki/E.164)
 10. **Вебсайт**- maxLength=256
 11. **Фейсбук**- maxLength=256
 12. **Інстаграм**- maxLength=256
