@@ -90,7 +90,7 @@
 15. **Опис процедури зарахування**- minLength=3, maxLength=500 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 16. **Покриття**- автоматично правильний формат
 17. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
-18. **Населений пункт**- required,  minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
+18. **Населений пункт**- required,  minLength=3, maxLength=60, кирилиця (мінімум 1 літера). Not allowed: special characters (except ' - )
 19. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
 20. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ) and Latin letters. 
 21. **Телефон (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
