@@ -141,12 +141,13 @@
 14. **Піднапрямок** – required, автоматично правильний формат.
 15. **Плановий формат занять** – автоматично правильний формат.
 16. **В групу діє конкурсний відбір** – автоматично правильний формат.
-17. **Інформація про конкурсний відбір** – minLength=3, maxLength=500, кирилиця, латиниця, числа, символи. (Поле має містити щонайменше одну літеру)
-18. **Місце проведення** – minLength=1, maxLength=60, кирилиця, латиниця, числа, символи. 
-19. **Умови участі** – minLength=3, maxLength=2000, кирилиця, латиниця, числа, символи.
+17. **Інформація про конкурсний відбір** – required (якщо вибрано 
+"Є конкурсний відбір"),minLength=3, maxLength=500, кирилиця, латиниця, числа, символи. (Поле має містити щонайменше одну літеру)
+18. **Місце проведення** – required, minLength=1, maxLength=60, кирилиця, латиниця, числа, символи. 
+19. **Умови участі** – required, minLength=3, maxLength=2000, кирилиця, латиниця, числа, символи.
 20. **Ціна** – required, тільки цифри (від 1 до 100000). Not allowed: special characters (except . )
 21. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
-22. **Населений пункт**- required,  minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
+22. **Населений пункт**- required, minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 23. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
 24. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
 25. **Телефон (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
