@@ -92,7 +92,7 @@
 17. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 18. **Населений пункт**- required,  minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 19. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
-20. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
+20. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
 21. **Телефон (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 22. **Телефон**- required, тільки цифри, автоматична перевірка формату телефону
 23. **Електронна пошта (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
@@ -149,7 +149,7 @@
 21. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 22. **Населений пункт**- required, minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 23. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
-24. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
+24. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
 25. **Телефон (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 26. **Телефон**- required, тільки цифри, автоматична перевірка формату телефону
 27. **Електронна пошта (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
