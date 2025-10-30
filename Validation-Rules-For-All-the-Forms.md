@@ -73,7 +73,7 @@
         ]
       }
 2. **Назва групи** -  required, minLength=3, maxLength=250 кирилиця, латиниця, числа (включно дробові), символи, поле має містити щонайменше одну літеру.
-2. **Коротка назва**- required, minLength=3, maxLength=120 кирилиця, латиниця, числа, символи
+2. **Коротка назва**- required, minLength=3, maxLength=120 кирилиця, латиниця, числа, символи, поле має містити щонайменше одну літеру.
 3. **Вік учасників**- required, тільки цифри (від 0 до 120 років). Поле "Від" не може бути більший або дорівнювати поля "До".
 4. **Навчальний період**- required, ДД/ММ
 5. **Плановий розклад**- required, автоматично правильний формат (Час- 'Від' повинно бути більшим ніж 'До'.)
@@ -92,7 +92,7 @@
 17. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 18. **Населений пункт**- required,  minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 19. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
-20. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ) and Latin letters. 
+20. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
 21. **Телефон (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 22. **Телефон**- required, тільки цифри, автоматична перевірка формату телефону
 23. **Електронна пошта (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
@@ -148,7 +148,7 @@
 21. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 22. **Населений пункт**- required,  minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 23. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
-24. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ) and Latin letters. 
+24. **Будинок**- required,  minLength=1, maxLength=15, кирилиця, латиниця, числа, пробіл (мінімум 1 цифра). Not allowed: special characters (except - and / ). 
 25. **Телефон (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 26. **Телефон**- required, тільки цифри, автоматична перевірка формату телефону
 27. **Електронна пошта (Тип)**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
