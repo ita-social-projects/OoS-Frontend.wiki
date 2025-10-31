@@ -80,7 +80,7 @@
 6. **Мова викладання**- required, автоматично правильний формат
 7. **Плановий формат занять**- required, автоматично правильний формат
 8. **Загальна кількість місць в групі**- required, тільки цифри (від 1 до 100000)
-9. **Ціна**- required, тільки цифри, десяткові числа (від 1 до 100000). Not allowed: special characters (except . ) (No more than two digits after the decimal point.)
+9. **Ціна**- required. Value must be between 1 and 100000. Digits only: decimal numbers allowed, maximum two digits after the decimal point. No special characters allowed except ".".  
 10. **Тип групи**- required, автоматично правильний формат (Якщо користувач обирає у полі Підпорядкування = "Мінспорт", то значення поля Тип групи автоматично змінюється на Секція)
 10. **Фотографії**- required, min-1, max-10. Вимоги аналогічні до "Обкладинка"
 11. **Назва розділу**- required, minLength=3, maxLength=120 кирилиця, латиниця, числа, символи (мінімум 1 літера)
@@ -145,7 +145,7 @@
 "Є конкурсний відбір"),minLength=3, maxLength=500, кирилиця, латиниця, числа, символи. (Поле має містити щонайменше одну літеру)
 18. **Місце проведення** – required, minLength=1, maxLength=60, кирилиця, латиниця, числа, символи. 
 19. **Умови участі** – required, minLength=3, maxLength=2000, кирилиця, латиниця, числа, символи.
-20. **Ціна**- required, тільки цифри, десяткові числа (від 1 до 100000). Not allowed: special characters (except . ) (Максимум два знаки після крапки)
+20. **Ціна**- required. Value must be between 1 and 100000. Digits only: decimal numbers allowed, maximum two digits after the decimal point. No special characters allowed except ".".
 21. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 22. **Населений пункт**- required, minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 23. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
