@@ -80,7 +80,7 @@
 7. **Мова викладання**-   required, автоматично правильний формат
 8. **Плановий формат занять**- required, автоматично правильний формат
 9. **Загальна кількість місць в групі**- required, тільки цифри (від 1 до 100000)
-10. **Ціна**- required. Value must be between 1 and 100000. Digits only: decimal numbers allowed, maximum two digits after the decimal point. No special characters allowed except "."
+10. **Ціна**- required. Value must be between 0,01 and 100000. Digits only: decimal numbers allowed, maximum two digits after the decimal point. No special characters allowed except "."
 11. **Пільгові умови**
 11.1. **Опис пільгових умов** - require, minLength=3, maxLength=2000 кирилиця, латиниця, числа, символи (мінімум 1 літера).
 12. **Тип групи**- required, автоматично правильний формат (Якщо користувач обирає у полі Підпорядкування = "Мінспорт", то значення поля Тип групи автоматично змінюється на Секція)
@@ -145,7 +145,7 @@
 "Є конкурсний відбір"),minLength=3, maxLength=2000, кирилиця, латиниця, числа, символи. (Поле має містити щонайменше одну літеру)
 18. **Місце проведення** – required, minLength=1, maxLength=60, кирилиця, латиниця, числа, символи. 
 19. **Умови участі** – required, minLength=3, maxLength=2000, кирилиця, латиниця, числа, символи.
-20. **Ціна**- required. Value must be between 1 and 100000. Digits only: decimal numbers allowed, maximum two digits after the decimal point. No special characters allowed except ".".
+20. **Ціна**- required. Value must be between 0,01 and 100000. Digits only: decimal numbers allowed, maximum two digits after the decimal point. No special characters allowed except ".".
 21. **Заголовок адреси**- required, minLength=3, maxLength=60 кирилиця, латиниця, числа, символи (мінімум 1 літера)
 22. **Населений пункт**- required, minLength=3, maxLength=60, кирилиця. Not allowed: special characters (except ' - )
 23. **Вулиця**- required, minLength=1, maxLength=60, кирилиця, числа, пробіл (мінімум 1 літера). Not allowed: special characters (except - . ' ) and Latin letters.
